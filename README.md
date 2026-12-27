@@ -6,7 +6,7 @@
 
 ### <a href="https://github.com/RyanDBurke/blip"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-dark.gif"><img src="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-light.gif" width="28" align="absmiddle" alt="Blip, a pixel-art dog"></picture> blip</a>
 
-I wanted a claude <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.102.0/icons/claude-color.svg" width="16" align="absmiddle" alt="Claude logo"> session manager thingy with:
+I wanted a <img src="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/claude-logo.png" height="18" align="absmiddle" alt="Claude"> session manager thingy with:
 
 * 🌐 No unnecessary network/api calls
 * 🪟 No unnecessary floating window
