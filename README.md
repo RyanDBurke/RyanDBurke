@@ -10,4 +10,4 @@ I wanted a claude session manager thingy with:
 
 * 🌐 No unnecessary network/api calls
 * 🪟 No unnecessary floating window
-* 🔕 No audible notifications (please no more dings, my slack does this enough as-is)
+* 🔕 No audible notifications (please no more dings, my slack <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/slack/slack-original.svg" width="16" align="absmiddle" alt="Slack logo"> does this enough as-is)
