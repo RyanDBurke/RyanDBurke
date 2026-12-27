@@ -4,7 +4,7 @@
 * 🏢 **Professionally:** they pay me to make fullstack .NET apps, so I make fullstack .NET apps
 * 🐶 **Unprofessionally:** currently working on blip
 
-### [blip](https://github.com/RyanDBurke/blip)
+### <a href="https://github.com/RyanDBurke/blip"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-dark.gif"><img src="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-light.gif" width="28" align="absmiddle" alt="Blip, a pixel-art dog"></picture> blip</a>
 
 I wanted a claude session manager thingy with:
 
