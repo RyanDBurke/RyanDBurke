@@ -1,4 +1,4 @@
-<h2 align="center">senior swe 🧑‍💻</h2>
+<h2 align="center">Senior Software Engineer 🧑‍💻</h2>
 
 * 🔎 **Really into software architecture:** yeah we can make the apps look pretty, but why not make the code look pretty too
 * 🏢 **Professionally:** they pay me to make fullstack .NET apps, so I make fullstack .NET apps
