@@ -9,3 +9,11 @@ I wanted a <picture><img src="https://raw.githubusercontent.com/RyanDBurke/blip/
 * 🌐 No unnecessary network/api calls
 * 🪟 No unnecessary floating window
 * 🔕 No audible notifications (please no more dings, my slack <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/slack/slack-original.svg" width="16" align="absmiddle" alt="Slack logo"></picture> does this enough as-is)
+
+### <picture><img src="https://raw.githubusercontent.com/RyanDBurke/tray-young/main/internal/art/ball.png" width="28" align="absmiddle" alt="Orange basketball"></picture> tray-young <a href="https://github.com/RyanDBurke/tray-young" title="View tray-young on GitHub" aria-label="View tray-young on GitHub">↗&#xFE0E;</a>
+
+NBA scores and tip-off times, right from the Windows tray (still building the first version):
+
+* 🏀 Hover to see every game today
+* ⭐ Your team's game is always first
+* 🌙 Last night's scores stick around until today's first tip-off
