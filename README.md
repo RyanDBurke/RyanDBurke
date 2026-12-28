@@ -1,8 +1,12 @@
 <h3 align="center">I'm Ryan <picture><img src="images/me.webp" height="28" align="absmiddle" alt="Cartoon of Ryan"></picture>, a senior software engineer living on the east coast.</h3>
 
-### <picture><img src="images/currently-working-on.gif" width="100%" alt="Currently working on"></picture>
-
 <table>
+<thead>
+<tr>
+<td colspan="2"><picture><img src="images/currently-working-on.gif" width="100%" alt="Currently working on"></picture></td>
+</tr>
+</thead>
+<tbody>
 <tr>
 <td width="50%" valign="top">
 
@@ -27,4 +31,5 @@ NBA scores and tip-off times, right from the Windows tray (BETA):
 <br>
 </td>
 </tr>
+</tbody>
 </table>
