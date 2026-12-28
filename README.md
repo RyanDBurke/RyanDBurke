@@ -24,7 +24,7 @@ NBA scores and tip-off times, right from the Windows tray (still building the fi
 * 🏀 Hover to see every game today
 * ⭐ Your team's game is always first
 * 🌙 Last night's scores stick around until today's first tip-off
-
+<br>
 </td>
 </tr>
 </table>
