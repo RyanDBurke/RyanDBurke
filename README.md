@@ -1,8 +1,6 @@
 I'm Ryan <picture><img src="images/me.webp" height="24" align="absmiddle" alt="Cartoon of Ryan"></picture>, a senior software engineer living on the east coast.
 
-* 🔎 **Really into software architecture:** yeah we can make the apps look pretty, but why not make the code look pretty too
-* 🏢 **Professionally:** they pay me to make fullstack .NET apps, so I make fullstack .NET apps
-* 🐶 **Unprofessionally:** currently working on blip
+## Currently working on
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-dark.gif"><img src="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-light.gif" width="28" align="absmiddle" alt="Blip, a pixel-art dog"></picture> blip <a href="https://github.com/RyanDBurke/blip" title="View blip on GitHub" aria-label="View blip on GitHub">↗&#xFE0E;</a>
 
