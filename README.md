@@ -1,4 +1,4 @@
-<h2 align="center">Senior Software Engineer 🧑‍💻</h2>
+I'm Ryan <img src="images/me.webp" height="24" align="absmiddle" alt="Cartoon of Ryan">, a senior software engineer living on the east coast.
 
 * 🔎 **Really into software architecture:** yeah we can make the apps look pretty, but why not make the code look pretty too
 * 🏢 **Professionally:** they pay me to make fullstack .NET apps, so I make fullstack .NET apps
