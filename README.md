@@ -26,8 +26,8 @@ I wanted a <picture><img src="https://raw.githubusercontent.com/RyanDBurke/blip/
 NBA scores and tip-off times, right from the Windows tray (BETA):
 
 * 🏀 Hover to see every game today
-* ⭐ Your team's game is always first
-* 🌙 Last night's scores stick around until today's first tip-off
+* ⭐ Set your favorite teams
+* 📅 See yesterday's scores and tomorrow's matchups
 <br>
 </td>
 </tr>
