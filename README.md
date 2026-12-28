@@ -1,4 +1,4 @@
-<p align="center">I'm Ryan <picture><img src="images/me.webp" height="24" align="absmiddle" alt="Cartoon of Ryan"></picture>, a senior software engineer living on the east coast.</p>
+<h3 align="center">I'm Ryan <picture><img src="images/me.webp" height="28" align="absmiddle" alt="Cartoon of Ryan"></picture>, a senior software engineer living on the east coast.</h3>
 
 ## Currently working on
 
