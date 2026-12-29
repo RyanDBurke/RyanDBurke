@@ -25,7 +25,7 @@ I wanted a <picture><img src="https://raw.githubusercontent.com/RyanDBurke/blip/
 
 I wanted a quick-and-easy way to check on NBA scores, so I made this:
 
-* 🏀 Hover to see every game today
+* <picture><img src="https://raw.githubusercontent.com/RyanDBurke/tray-young/main/internal/art/ball.png" width="16" align="absmiddle" alt="Basketball"></picture> Hover to see every game today
 * <picture><img src="https://raw.githubusercontent.com/RyanDBurke/tray-young/main/internal/art/star.png" width="16" align="absmiddle" alt="Star"></picture> Set your favorite teams
 * 📅 See yesterday's scores and tomorrow's matchups
 <br>
