@@ -23,7 +23,7 @@ I wanted a <picture><img src="https://raw.githubusercontent.com/RyanDBurke/blip/
 
 ### <picture><img src="https://raw.githubusercontent.com/RyanDBurke/tray-young/main/internal/art/ball.png" width="28" align="absmiddle" alt="Orange basketball"></picture> tray-young <a href="https://github.com/RyanDBurke/tray-young" title="View tray-young on GitHub" aria-label="View tray-young on GitHub">↗&#xFE0E;</a>
 
-Needed a quick way to see NBA scores:
+I wanted a quick-and-easy way to check on NBA scores, so I made this:
 
 * 🏀 Hover to see every game today
 * ⭐ Set your favorite teams
