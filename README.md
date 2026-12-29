@@ -14,8 +14,8 @@
 
 I wanted a <picture><img src="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/claude-logo.png" height="18" align="absmiddle" alt="Claude"></picture> session manager thingy with:
 
-* 🌐 No unnecessary network/api calls
-* 🪟 No unnecessary floating window
+* 🌐 No network/api calls
+* 🪟 No floating window
 * 🔕 No audible notifications (please no more dings, my slack <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/slack/slack-original.svg" width="16" align="absmiddle" alt="Slack logo"></picture> does this enough as-is)
 
 </td>
