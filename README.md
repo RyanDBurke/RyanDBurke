@@ -1,8 +1,6 @@
+<h2 align="center">Currently working on</h2>
 <table>
 <thead>
-<tr>
-<td colspan="2" align="center">currently working on</td>
-</tr>
 </thead>
 <tbody>
 <tr>
