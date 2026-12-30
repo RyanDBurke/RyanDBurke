@@ -1,9 +1,7 @@
-<h3 align="center">I'm Ryan <picture><img src="images/me.webp" height="28" align="absmiddle" alt="Cartoon of Ryan"></picture>, a senior software engineer living on the east coast.</h3>
-
 <table>
 <thead>
 <tr>
-<td colspan="2"><picture><img src="images/currently-working-on.gif" width="100%" alt="Currently working on"></picture></td>
+<td colspan="2" align="center">currently working on</td>
 </tr>
 </thead>
 <tbody>
