@@ -6,7 +6,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-dark.gif"><img src="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-light.gif" width="28" align="absmiddle" alt="Blip, a pixel-art dog"></picture> blip <a href="https://github.com/RyanDBurke/blip" title="View blip on GitHub" aria-label="View blip on GitHub">↗&#xFE0E;</a>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-dark.gif"><img src="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/blip-light.gif" width="28" align="absmiddle" alt="Blip, a pixel-art dog"></picture> blip <a href="https://rburke.dev/blip" title="View blip on rburke.dev" aria-label="View blip on rburke.dev">↗&#xFE0E;</a>
 
 I wanted a <picture><img src="https://raw.githubusercontent.com/RyanDBurke/blip/main/docs/readme-images/claude-logo.png" height="18" align="absmiddle" alt="Claude"></picture> session manager thingy with:
 
@@ -17,7 +17,7 @@ I wanted a <picture><img src="https://raw.githubusercontent.com/RyanDBurke/blip/
 </td>
 <td width="50%" valign="top">
 
-### <picture><img src="https://raw.githubusercontent.com/RyanDBurke/tray-young/main/internal/art/ball.png" width="28" align="absmiddle" alt="Orange basketball"></picture> tray-young <a href="https://github.com/RyanDBurke/tray-young" title="View tray-young on GitHub" aria-label="View tray-young on GitHub">↗&#xFE0E;</a>
+### <picture><img src="https://raw.githubusercontent.com/RyanDBurke/tray-young/main/internal/art/ball.png" width="28" align="absmiddle" alt="Orange basketball"></picture> tray-young <a href="https://rburke.dev/tray-young" title="View tray-young on rburke.dev" aria-label="View tray-young on rburke.dev">↗&#xFE0E;</a>
 
 I wanted a quick-and-easy way to check on NBA scores, so I made this:
 
